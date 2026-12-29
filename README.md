@@ -1,6 +1,6 @@
 # Olá, me chamo Mateus Sousa 👋
 
-**Desenvolvedor Back-End | Análise e Desenvolvimento de Sistemas**
+**Desenvolvedor Back-End Júnior | Java • Spring Boot • Python • SQL • Docker | APIs REST & Automação | Estudante de ADS**
 
 Combinando uma sólida bagagem técnica e analítica do setor industrial com o desenvolvimento de software moderno. Foco na resolução de problemas complexos, criação de APIs robustas, automação de processos e integração de soluções orientadas a dados.
 
@@ -50,5 +50,5 @@ Acredito no uso inteligente da Inteligência Artificial como um copiloto técnic
 
 ### 📬 Conecte-se Comigo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/mateus-sousa-7b7254123)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-sousa-7b7254123)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateusamsousa93@gmail.com)
